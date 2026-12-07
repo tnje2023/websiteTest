@@ -1,13 +1,10 @@
 
 let LuckyEmblems = [];
 let LuckyEmblemNum = 5;
-let DearlyBeloved
 
-async function setup() {
+function setup() {
   createCanvas(400, 400);
-  DearlyBeloved = await
-  loadSound("Kingdom Hearts II Music - Twilight Town (Roxas).mp3");
-//make the emblems
+  //make the emblems
   for (let i = 0; i < 5; i++) {
     let x, y;
     let overlapping = true;
