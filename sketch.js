@@ -1,17 +1,19 @@
 
 let LuckyEmblems = [];
-let LuckyEmblemNum = 5;
+let LuckyEmblemNum = 30;
+let DearlyBeloved
 
 function setup() {
-  createCanvas(400, 400);
-  //make the emblems
-  for (let i = 0; i < 5; i++) {
+  createCanvas(600, 600);
+ 
+//make the emblems
+  for (let i = 0; i < 30; i++) {
     let x, y;
     let overlapping = true;
 //1k tries, no overlapping
     for (let k = 0; k < 1000 && overlapping; k++) {
-      x = random(50, 350);
-      y = random(50, 350);
+      x = random(50, 550);
+      y = random(50, 550);
       overlapping = false;
 //If overlapping don't do it
       for (let j = 0; j < LuckyEmblems.length; j++) {
@@ -30,12 +32,6 @@ function setup() {
   }
 }
 
-function mousePressed(){
-if (!DearlyBeloved.isPlaying()) {
-    DearlyBeloved.play();
-  }
-}
-
 function draw() {
   background(0);
 
@@ -51,9 +47,9 @@ class LuckyEmblem {
   constructor(x, y) {
     this.x = x;
     this.y = y;
-    this.headSize = 40;
+    this.headSize = 10;
     this.earSize = this.headSize * (3 / 5);
-    this.radius = 40
+    this.radius = 10
   this.baseColor = color(0,0,0)
   this.currentColor = color(0,0,0);
   this.hoverColor = color(255,255,255);
